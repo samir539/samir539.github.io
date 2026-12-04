@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../style.css?v=12">
+    <script type="module" src="latex-renderer.js?v=3"></script>
+    <title>JAX fundamentals | SigMem</title>
+</head>
+<body>
+    <nav class="nav-bar-style" aria-label="Main navigation">
+        <a href="../../index.html?v=nav2">About</a> | <a href="../projects.html?v=nav2" aria-current="page">Projects</a> | <a href="../self-sovereignty.html?v=nav2">Self Sovereignty</a> | <a href="../notes.html?v=nav2">Notes</a> | <a href="../books.html?v=nav2">Books</a>
+    </nav>
+
+    <main id="container2" class="latex-page">
+        <p><a href="../sigmem.html">SigMem</a> / Updates</p>
+        <article>
+            <h1 id="topic_title">JAX fundamentals</h1>
+            <p class="post-status">Date: TBD</p>
+            <hr class="post-rule">
+            <latex-js class="latex-post" baseURL="https://cdn.jsdelivr.net/npm/latex.js@0.12.4/dist/">
+\documentclass{article}
+\begin{document}
+
+\section*{A first step}
+
+JAX combines NumPy-style array operations with function transformations. One useful starting point is automatic differentiation. For the function $f(x) = x^2$, its derivative is
+
+\[
+\frac{d}{dx} f(x) = 2x.
+\]
+
+In JAX, \texttt{jax.grad} can compute this derivative at a chosen input. This post will grow into notes and experiments with transformations such as \texttt{grad}, \texttt{jit}, and \texttt{vmap}.
+\end{document}
+            </latex-js>
+        </article>
+    </main>
+</body>
+</html>
